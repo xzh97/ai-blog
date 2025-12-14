@@ -1,0 +1,164 @@
+.demos-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: var(--primary-color);
+  transition: color 0.3s;
+}
+
+.dark .page-title {
+  color: #ffffff;
+}
+
+.page-subtitle {
+  text-align: center;
+  color: var(--secondary-color);
+  margin-bottom: 3rem;
+  transition: color 0.3s;
+}
+
+.dark .page-subtitle {
+  color: #ffffff;
+}
+
+.demos-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--secondary-color);
+  transition: color 0.3s;
+}
+
+.dark .demos-empty {
+  color: #ffffff;
+}
+
+.demos-empty-hint {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.demos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.demo-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.dark .demo-card {
+  background: #282c34;
+  border-color: #3a3f4b;
+}
+
+.demo-card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-4px);
+  border-color: var(--primary-color);
+}
+
+.dark .demo-card:hover {
+  border-color: #ffffff;
+}
+
+.demo-thumbnail {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: var(--code-bg);
+}
+
+.demo-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.demo-card:hover .demo-thumbnail img {
+  transform: scale(1.05);
+}
+
+.demo-content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.demo-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--primary-color);
+  transition: color 0.3s;
+}
+
+.dark .demo-title {
+  color: #ffffff;
+}
+
+.demo-description {
+  color: var(--secondary-color);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  flex: 1;
+  transition: color 0.3s;
+}
+
+.dark .demo-description {
+  color: #ffffff;
+}
+
+.demo-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.demo-tag {
+  padding: 0.25rem 0.75rem;
+  background: var(--code-bg);
+  border-radius: 12px;
+  font-size: 0.85rem;
+  color: var(--secondary-color);
+  transition: all 0.3s;
+}
+
+.dark .demo-tag {
+  background: #3a3f4b;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .demos-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .demo-content {
+    padding: 1.25rem;
+  }
+}
+

@@ -1,0 +1,19 @@
+.about-page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-content {
+  line-height: 1.8;
+  color: var(--secondary-color);
+  transition: color 0.3s;
+}
+
+.dark .about-content {
+  color: #ffffff;
+}
+
+.about-content p {
+  margin-bottom: 1rem;
+}
+

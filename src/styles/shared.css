@@ -1,0 +1,91 @@
+/* 共享样式 - 文章卡片等 */
+
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.post-card {
+  padding: 2rem;
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: box-shadow 0.3s;
+}
+
+.dark .post-card {
+  background: #282c34;
+  border-color: #3a3f4b;
+}
+
+.post-card:hover {
+  box-shadow: var(--shadow);
+}
+
+.post-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.post-title a {
+  color: var(--primary-color);
+  transition: color 0.3s;
+}
+
+.dark .post-title a {
+  color: #ffffff;
+}
+
+.post-meta {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--secondary-color);
+}
+
+.dark .post-meta {
+  color: #ffffff;
+}
+
+.post-category {
+  color: var(--link-color);
+  padding: 0.2rem 0.5rem;
+  background: var(--code-bg);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  transition: all 0.3s;
+}
+
+.dark .post-category {
+  color: #ffffff;
+  background: #3a3f4b;
+}
+
+.post-excerpt {
+  color: var(--secondary-color);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.dark .post-excerpt {
+  color: #ffffff;
+}
+
+.post-read-more {
+  color: var(--link-color);
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.dark .post-read-more {
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .post-card {
+    padding: 1.5rem;
+  }
+}
+

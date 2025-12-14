@@ -1,0 +1,42 @@
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.tag-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--code-bg);
+  border-radius: 20px;
+  transition: all 0.3s;
+  color: var(--secondary-color);
+}
+
+.dark .tag-item {
+  background: #3a3f4b;
+  color: #ffffff;
+}
+
+.tag-item:hover {
+  background: var(--primary-color);
+  color: var(--bg-color);
+}
+
+.dark .tag-item:hover {
+  background: #ffffff;
+  color: #282c34;
+}
+
+.tag-name {
+  font-size: 0.95rem;
+}
+
+.tag-count {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
